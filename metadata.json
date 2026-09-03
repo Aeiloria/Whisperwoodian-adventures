@@ -1,0 +1,6 @@
+{
+  "name": "Whisperwood Sanctuary & Triquel Chronicles",
+  "description": "A cozy, woodland slice-of-life sanctuary RPG featuring the Four Paths of Kin (Deerkin, Bearkin, Foxlings, Fae), Myco-Aura Sentinel living eco-infrastructure, Consent Cartography, Guide Creatures, herbal tea ceremonies, and Keylontic language lore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

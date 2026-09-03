@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-earth-dark: #131b0c;
+    --color-earth-deep: #283618;
+    --color-earth-sage: #606c38;
+    --color-earth-sand: #dda15e;
+    --color-earth-terracotta: #bc6c25;
+    --color-earth-cream: #fefae0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #131b0c;
+    color: #fefae0;
+  }
+
+  h1, h2, h3, .font-serif-jrpg {
+    font-family: 'Cinzel', Georgia, serif;
+  }
+
+  .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+/* Natural Tones custom gradients & effects */
+.bg-natural-forest {
+  background: linear-gradient(180deg, #606c38 0%, #283618 50%, #131b0c 100%);
+}
+
+.bg-natural-card {
+  background-color: rgba(40, 54, 24, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(221, 161, 94, 0.25);
+}
+
+.bg-natural-cream-card {
+  background-color: rgba(254, 250, 224, 0.95);
+  color: #283618;
+  border-bottom: 4px solid #bc6c25;
+}
+
+/* Custom JRPG scanlines & ambient biological atmosphere */
+.bg-scanlines {
+  background: linear-gradient(
+    rgba(19, 27, 12, 0) 50%, 
+    rgba(0, 0, 0, 0.3) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(188, 108, 37, 0.03),
+    rgba(96, 108, 56, 0.02),
+    rgba(221, 161, 94, 0.03)
+  );
+  background-size: 100% 3px, 6px 100%;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.04); }
+}
+
+@keyframes af-rush-shake {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-3px, 2px); }
+  40% { transform: translate(3px, -2px); }
+  60% { transform: translate(-2px, -3px); }
+  80% { transform: translate(2px, 3px); }
+  100% { transform: translate(0, 0); }
+}
+
+.animate-float {
+  animation: float-slow 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+.animate-af-shake {
+  animation: af-rush-shake 0.15s ease-in-out infinite;
+}
+
+/* Custom Natural Tones scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(19, 27, 12, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(188, 108, 37, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(221, 161, 94, 0.7);
+}
